@@ -1,46 +1,69 @@
-# Serine Boutiche: portfolio
+# 🦋 Serine Boutiche | Portfolio
 
-Next.js (App Router), React, TypeScript, Tailwind CSS, Motion and Lucide. No database, backend, API keys or environment variables. Fonts are bundled locally.
+**AI & Full-Stack Developer · Fourth-year AI Engineering student at ENSIA, Algeria**
 
-## Run it locally
-Needs Node.js 20.9 or newer.
+A personal portfolio built around one idea: *a digital universe where intelligence meets creativity.* Butterflies stand for transformation and continuous learning, woven together with neural network visuals.
 
-    npm install
-    npm run dev        # http://localhost:3000
-    npm run build      # production build
-    npm start          # serve the build
+🔗 **Live site:** https://serine-boutiche.vercel.app
 
-## Deploy to Vercel
-1. Push this folder to a new GitHub repository:
+## About me
 
-       git init
-       git add .
-       git commit -m "Portfolio"
-       git branch -M main
-       git remote add origin https://github.com/B-serine/<repo-name>.git
-       git push -u origin main
+I enjoy building end-to-end solutions, from machine learning and deep learning models to full-stack web and mobile applications. My interests include:
 
-2. On vercel.com choose **Add New > Project**, import the repository and press **Deploy**. Keep the default settings.
+- Artificial Intelligence and Machine Learning
+- Computer Vision and Natural Language Processing
+- Geospatial AI and Remote Sensing
+- Cybersecurity and Biometrics
+- Data Science and Analytics
+- Full-Stack and Mobile Development
 
-(Or run `npx vercel` in this folder.)
+## What's inside
 
-## Update your content
-| What | File |
-|---|---|
-| Name, intro, about, links, languages, interests, portrait | `src/data/profile.ts` |
-| Projects, statuses, featured list (`featuredIds`) | `src/data/projects.ts` |
-| Internships | `src/data/experience.ts` |
-| Competitions | `src/data/hackathons.ts` |
-| Skills | `src/data/skills.ts` |
-| Education and certifications | `src/data/certifications.ts` |
+- **Animated hero** with an interactive neural network butterfly
+- **Experience** at CDTA (AI research) and ASAL, the Algerian Space Agency (GeoAI and remote sensing)
+- **Hackathons and competitions**
+- **Project gallery** with featured work, category filters, search and detailed views
+- **Technical skills, education, certifications, languages and interests**
+- **Contact form** that opens your email app, with no data stored
+- **Responsive design** with support for reduced-motion preferences
 
-Put images in `public/` and reference them from the root, e.g. `public/images/serine.jpg` becomes `"/images/serine.jpg"`.
+## Built with
 
-## Fill these in before sharing
-- **Portrait:** `portrait` in `profile.ts` (a monogram shows until then).
-- **Each project:** `technologies`, `contribution`, `status`, `github`, `demo`, `images`. Empty fields are hidden or listed as "still to be added". Without a `github` link, the button opens your GitHub profile.
-- **Events:** `category`, `year`, `role`, `project`, `photos`. To show a win, set `achievement: "Winner"` **and** `achievementVerified: true`.
-- **Certificates:** `year` and `url` where you have them.
-- **Logos:** `logo` in `experience.ts`, only with official files you're allowed to use.
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://react.dev/) and [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) for animations
+- [Lucide](https://lucide.dev/) icons
 
-The project thumbnails are original illustrations, not screenshots.
+
+
+## Run locally
+
+Requires Node.js 20.9 or newer.
+
+```bash
+git clone https://github.com/B-serine/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Project structure
+
+```text
+src/
+├── app/          # Layout, page and global styles
+├── components/   # UI sections and reusable components
+├── data/         # Portfolio content
+└── lib/          # Helpers
+```
+
+## Get in touch
+
+- **Email:** serine.boutiche@ensia.edu.dz
+- **LinkedIn:** [Serine Boutiche](https://www.linkedin.com/in/serine-boutiche-b17699323/)
+- **GitHub:** [@B-serine](https://github.com/B-serine)
+
+Have an idea? Let's build something extraordinary. 🦋
