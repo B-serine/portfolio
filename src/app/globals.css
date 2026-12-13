@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/full.css";
+@import "@fontsource-variable/figtree";
+
+@theme {
+  --color-deep: #24113d;
+  --color-royal: #6c43b8;
+  --color-lavender: #b99aff;
+  --color-pink: #f2a6d5;
+  --color-blush: #f9d7ec;
+  --color-mist: #f6f0fc;
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--color-mist); color: var(--color-deep); font-family: var(--font-sans); overflow-x: clip; }
+
+@layer base {
+  h1, h2, h3 { font-family: var(--font-display); font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -0.015em; line-height: 1.08; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-royal); outline-offset: 3px; }
+  .dark-zone :focus-visible { outline-color: var(--color-pink); }
+}
+
+@layer components {
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .section { padding-block: clamp(4.5rem, 10vw, 8rem); }
+  .h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 500; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3rem; padding: .7rem 1.5rem; border-radius: 999px; font-weight: 600; cursor: pointer; transition: transform .2s, background-color .2s, box-shadow .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-pink { background: var(--color-pink); color: var(--color-deep); }
+  .btn-pink:hover { box-shadow: 0 10px 30px -8px var(--color-pink); }
+  .btn-royal { background: var(--color-royal); color: white; }
+  .btn-royal:hover { box-shadow: 0 10px 30px -10px var(--color-royal); }
+  .btn-line { border: 1.5px solid color-mix(in srgb, currentColor 35%, transparent); }
+  .btn-line:hover { background: color-mix(in srgb, currentColor 9%, transparent); }
+  .tag { display: inline-block; border-radius: 999px; padding: .2rem .7rem; font-size: .8rem; font-weight: 500; background: color-mix(in srgb, var(--color-lavender) 24%, transparent); }
+  .glass { background: rgb(255 255 255 / .08); border: 1px solid rgb(255 255 255 / .16); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .hide-scrollbar { scrollbar-width: none; }
+  .hide-scrollbar::-webkit-scrollbar { display: none; }
+  .lift { transition: transform .25s, box-shadow .25s; }
+  .lift:hover { transform: translateY(-5px); box-shadow: 0 24px 40px -24px rgb(36 17 61 / .45); }
+}
+
+/* Butterfly wing beat */
+.wing { transform-box: view-box; transform-origin: 60px 50px; animation: flap 1.6s ease-in-out infinite; }
+@keyframes flap { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.55); } }
+.drift { animation: drift 9s ease-in-out infinite; }
+@keyframes drift { 0%, 100% { translate: 0 0; rotate: -6deg; } 50% { translate: 14px -22px; rotate: 7deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+}
