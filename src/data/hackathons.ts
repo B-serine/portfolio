@@ -27,6 +27,6 @@ export const events: CompetitionEvent[] = [
   { ...blank, id: "forsa", name: "Forsa", category: "Datathon" },
   { ...blank, id: "technocraft", name: "Technocraft", category: "Hackathon" },
   // Once confirmed: achievement: "Winner", achievementVerified: true
-  { ...blank, id: "eunioa", name: "Eunioa 2026", year: "2026", category: "Ideathon" },
+  { ...blank, id: "eunioa", name: "Eunioa 2026(winners)", year: "2026", category: "Ideathon" },
   { ...blank, id: "aifest", name: "AiFest 2026", year: "2026", category: "Datathon" },
 ];
