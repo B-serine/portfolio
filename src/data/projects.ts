@@ -78,7 +78,7 @@ export const projects: Project[] = [
   }),
   project({
     id: "radioml", title: "RadioML Modulation Classification", categories: ["ai"], art: "wave",
-    summary: "Deep learning that automatically classifies the modulation scheme of radio signals, using the RadioML dataset.",
+    summary: "Deep learning that automatically classifies the modulation scheme of radio signals in wireless communication.",
     problem: "Identifying which modulation scheme a radio signal uses.",
     solution: "A deep learning approach to automatic modulation classification on the RadioML dataset.",
     tags: ["Deep learning", "Signals", "Classification"],
@@ -122,20 +122,6 @@ export const projects: Project[] = [
     tags: ["Time series", "Forecasting"],
   }),
   project({
-    id: "bi-dashboards", title: "Business Intelligence Dashboards", categories: ["ai"], art: "dashboard",
-    summary: "Interactive dashboards that present data insights and support decisions.",
-    problem: "Making data understandable for decision-making.",
-    solution: "Interactive dashboards presenting the insights.",
-    tags: ["Business intelligence", "Visualisation"],
-  }),
-  project({
-    id: "segmentation", title: "Customer Segmentation", categories: ["ai"], art: "clusters",
-    summary: "Clustering customers into groups with similar characteristics.",
-    problem: "Finding meaningful groups within a customer base.",
-    solution: "Data analysis and clustering.",
-    tags: ["Clustering", "Data analysis"],
-  }),
-  project({
     id: "electricity", title: "Electricity Consumption Forecasting & Anomaly Detection", categories: ["ai", "impact"], art: "anomaly",
     summary: "Forecasting electricity consumption and spotting unusual usage patterns.",
     problem: "Anticipating demand and noticing consumption that looks wrong.",
@@ -171,13 +157,6 @@ export const projects: Project[] = [
     tags: ["NLP", "Healthcare"],
   }),
   project({
-    id: "kaggle", title: "Kaggle Competitions", categories: ["ai"], art: "competition",
-    summary: "A collection of experiments, machine learning challenges and hands-on learning projects.",
-    problem: "Practising machine learning on varied, concrete challenges.",
-    solution: "Experiments and competition entries.",
-    tags: ["Machine learning", "Competitions"],
-  }),
-  project({
     id: "urban-sprawl", title: "Urban Sprawl Analysis", categories: ["vision"], art: "city",
     summary: "Analysing urban growth, compactness and fragmentation across cities using Landsat imagery from 2000 to 2024.",
     problem: "Seeing how urban areas have expanded over time.",
@@ -200,7 +179,7 @@ export const projects: Project[] = [
     tags: ["Computer vision", "Biometrics"],
   }),
   project({
-    id: "security-quiz", title: "MyKidTopia Kids Quiz App", categories: ["apps"], art: "quiz",
+    id: "security-quiz", title: "KidTopia Kids Quiz App", categories: ["apps"], art: "quiz",
     summary: "A quiz app that makes learning interactive and fun for kids.",
     problem: "Giving children an engaging way to learn through quizzes.",
     solution: "A kids' quiz application with interactive questions.",
@@ -254,21 +233,14 @@ export const projects: Project[] = [
     github: "https://github.com/B-serine/CakeStore",
   }),
   project({
-    id: "gym", title: "Gym Platform", categories: ["apps"], art: "gym",
+    id: "gym", title: "Train&Gain Gym platform", categories: ["apps"], art: "gym",
     summary: "A fitness website with workout plans, coaches and a shop.",
     problem: "Bringing training plans, coaches and equipment to one place.",
     solution: "A fitness-oriented website with plans, coaches and a shop.",
     tags: ["Web", "Fitness"],
   }),
   project({
-    id: "games", title: "Games Applications", categories: ["apps"], art: "game",
-    summary: "Interactive games and applications for web and mobile.",
-    problem: "Making interactive experiences that are enjoyable to use.",
-    solution: "Games and applications for web and mobile.",
-    tags: ["Web", "Mobile", "Games"],
-  }),
-  project({
-    id: "food", title: "Food Ordering Application", categories: ["apps"], art: "food", status: "Concept",
+    id: "food", title: "Benna Food Ordering Application", categories: ["apps"], art: "food", status: "Concept",
     summary: "A mobile app concept for browsing menus and ordering meals.",
     problem: "Browsing a menu and ordering without friction.",
     solution: "A mobile application concept.",
